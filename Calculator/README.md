@@ -16,7 +16,6 @@ This calculator performs basic mathematical operations with an easy-to-use inter
 - 🧹 Clear ("C") button
 - ⌫ Delete ("DEL") button
 - 🟰 Equal ("=") button
-- ⌨️ Keyboard support
 - 📱 Responsive design
 - 🎨 Clean and user-friendly interface
 
@@ -34,13 +33,12 @@ Live Demo (https://pragya158.github.io/codealpha_tasks/Calculator/)
 Explore the complete source code of this this project:
 click here: (https://github.com/Pragya158/codealpha_tasks/tree/main/Calculator)
 
-
 📂 Project Structure
 ```text
-Simple_Calculator/
+Calculator/
 │
-├── index.html
 ├── README.md
+├── index.html
 ├── script.js
 ├── style.css
 ```
@@ -67,7 +65,6 @@ Follow these steps to run the project locally:
 4. Press "=" to get the result.
 5. Use "DEL" to remove the last entered character.
 6. Use "C" to clear the display.
-7. You can also use your keyboard for calculations.
 
 🎯 Project Purpose
 
@@ -81,12 +78,6 @@ Through this project, I gained practical experience in:
 - DOM manipulation
 - Event handling
 - Handling mathematical operations
-
-🔮 Future Improvements
-
-- Add calculation history.
-- Improve advanced mathematical operations.
-- Add dark and light themes.
 
 👩‍💻 Author
 

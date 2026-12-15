@@ -76,7 +76,7 @@ JavaScript| Category filtering, lightbox, and interactive functionality
 ---
 
 📁 Project Structure
-
+```
 Image-Gallery/
 │
 ├── images/
@@ -88,7 +88,7 @@ Image-Gallery/
 ├── style.css
 │
 ├── script.js
-
+```text
 Folder Description:
 
 - "index.html" – Contains the main structure of the Image Gallery.

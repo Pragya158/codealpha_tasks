@@ -3,6 +3,7 @@
 A simple, clean, and responsive calculator built using HTML, CSS, and JavaScript.
 
 This calculator performs basic mathematical operations with an easy-to-use interface and a responsive layout.
+---
 
 ✨ Features
 
@@ -19,23 +20,29 @@ This calculator performs basic mathematical operations with an easy-to-use inter
 - 📱 Responsive design
 - 🎨 Clean and user-friendly interface
 
+---
+
 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 
+---
+
 Live Demo (https://pragya158.github.io/codealpha_tasks/Calculator/)
+
 
 🎥 Demo Video
 
 <img width="1230" height="691" alt="1000144936" src="https://github.com/user-attachments/assets/57b5151b-652e-4a34-b757-f05f85f9ec24" />
 
 
-
 ## Source Code
 Explore the complete source code of this this project:
 click here: (https://github.com/Pragya158/codealpha_tasks/tree/main/Calculator)
+
+---
 
 📂 Project Structure
 ```text
@@ -46,6 +53,7 @@ Calculator/
 ├── script.js
 ├── style.css
 ```
+---
 
 🚀 Getting Started
 
@@ -61,6 +69,8 @@ Follow these steps to run the project locally:
 
 4. Start using the calculator!
 
+---
+
 📖 How to Use
 
 1. Enter numbers using the calculator buttons.
@@ -69,6 +79,8 @@ Follow these steps to run the project locally:
 4. Press "=" to get the result.
 5. Use "DEL" to remove the last entered character.
 6. Use "C" to clear the display.
+
+---
 
 🎯 Project Purpose
 
@@ -82,6 +94,8 @@ Through this project, I gained practical experience in:
 - DOM manipulation
 - Event handling
 - Handling mathematical operations
+
+---
 
 👩‍💻 Author
 

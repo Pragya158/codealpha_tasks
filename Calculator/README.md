@@ -29,6 +29,10 @@ Live Demo (https://pragya158.github.io/codealpha_tasks/Calculator/)
 
 🎥 Demo Video
 
+<img width="1230" height="691" alt="1000144936" src="https://github.com/user-attachments/assets/57b5151b-652e-4a34-b757-f05f85f9ec24" />
+
+
+
 ## Source Code
 Explore the complete source code of this this project:
 click here: (https://github.com/Pragya158/codealpha_tasks/tree/main/Calculator)

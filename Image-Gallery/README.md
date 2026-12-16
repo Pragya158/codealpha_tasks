@@ -18,21 +18,21 @@ The main objective of this project is to create a visually appealing, responsive
 
 ✨ Features
 
-- Responsive Design: Adapts to different screen sizes, including desktop, tablet, and mobile.
+- Responsive Design:  Adapts to different screen sizes, including desktop, tablet, and mobile.
 
-- Category Filtering: Explore images by selecting different categories.
+- Category Filtering:  Explore images by selecting different categories.
 
-- Image Gallery Grid: Displays images in an organized and attractive layout.
+- Image Gallery Grid:  Displays images in an organized and attractive layout.
 
 - Lightbox Preview: View selected images in a larger overlay.
 
-- Next & Previous Navigation: Navigate between images within the lightbox.
+- Next & Previous Navigation:  Navigate between images within the lightbox.
 
-- Image Hover Effects: Interactive effects when hovering over image cards.
+- Image Hover Effects:  Interactive effects when hovering over image cards.
 
-- Smooth Transitions: Provides a smooth and engaging user experience.
+- Smooth Transitions:  Provides a smooth and engaging user experience.
 
-- Multiple Categories: Browse different collections of images.
+- Multiple Categories:  Browse different collections of images.
 
 ---
 
@@ -67,10 +67,15 @@ JavaScript| Category filtering, lightbox, and interactive functionality
 ⚙️ How It Works
 
 1. Open the Image Gallery website.
+
 2. Explore the available image categories.
+
 3. Select a category to filter the images.
+
 4. Click on an image to open its larger preview.
+
 5. Use Next and Previous buttons to navigate between images.
+
 6. Close the lightbox to return to the main gallery.
 
 ---
@@ -136,7 +141,8 @@ You can also use the Live Server extension in Visual Studio Code to run the proj
 
 
 
-- GitHub Repository: "View Source Code" (https://github.com/Pragya158/codealpha_tasks/tree/main/Image-Gallery)
+- GitHub Repository: "View Source Code"
+ (https://github.com/Pragya158/codealpha_tasks/tree/main/Image-Gallery)
 
 ---
 

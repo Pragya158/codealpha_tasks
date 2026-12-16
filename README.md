@@ -35,9 +35,12 @@ Features:
 
 Technologies Used: HTML5, CSS3, JavaScript
 
-🔗 Live Demo: "View Image Gallery" (https://pragya158.github.io/codealpha_tasks/Image-Gallery/)
+🔗 Live Demo: "View Image Gallery"
+ (https://pragya158.github.io/codealpha_tasks/Image-Gallery/)
 
-📂 Source Code: "View Image Gallery" (https://github.com/Pragya158/codealpha_tasks/tree/main/Image-Gallery)
+
+📂 Source Code: "View Image Gallery"
+ (https://github.com/Pragya158/codealpha_tasks/tree/main/Image-Gallery)
 
 ---
 
@@ -48,17 +51,25 @@ A simple and interactive calculator developed using HTML, CSS, and JavaScript to
 Features:
 
 - Addition, subtraction, multiplication, and division.
+
 - Percentage calculation.
+
 - Decimal number support.
+
 - Clear and delete functionality.
+
 - Interactive calculator buttons.
+
 - Clean and user-friendly interface.
 
 Technologies Used: HTML5, CSS3, JavaScript
 
-🔗 Live Demo: "View Calculator" (https://pragya158.github.io/codealpha_tasks/Calculator/)
+🔗 Live Demo: "View Calculator"
+ (https://pragya158.github.io/codealpha_tasks/Calculator/)
 
-📂 Source Code: "View Calculator" (https://github.com/Pragya158/codealpha_tasks/tree/main/Calculator)
+
+📂 Source Code: "View Calculator"
+ (https://github.com/Pragya158/codealpha_tasks/tree/main/Calculator)
 
 ---
 
@@ -69,37 +80,54 @@ A stylish and interactive music player web application that allows users to list
 Features:
 
 - Play and pause music.
+
 - Next and previous song controls.
+
 - Interactive playlist.
+
 - Song title and artist information.
+
 - Album artwork for each song.
+
 - Current playback time and total duration.
+
 - Interactive music progress bar.
+
 - Volume control.
+
 - Responsive user interface.
 
 Technologies Used: HTML5, CSS3, JavaScript
 
-🔗 Live Demo: "View Music Player" (https://pragya158.github.io/codealpha_tasks/Music-Player/)
+🔗 Live Demo: "View Music Player"
+ (https://pragya158.github.io/codealpha_tasks/Music-Player/)
 
-📂 Source Code: "View Music Player" (https://github.com/Pragya158/codealpha_tasks/tree/main/Music-Player)
+
+📂 Source Code: "View Music Player"
+ (https://github.com/Pragya158/codealpha_tasks/tree/main/Music-Player)
 
 ---
 
 🛠️ Technologies & Tools
 
 Technology / Tool | Purpose
-HTML5|  Structuring web pages
-CSS3|  Styling and responsive layouts
-JavaScript|  Functionality and interactivity
-Git|  Version control
-GitHub|  Code hosting and project management
-VS Code|  Code editor
+
+HTML5 |  Structuring web pages
+
+CSS3 |  Styling and responsive layouts
+
+JavaScript |  Functionality and interactivity
+
+Git |  Version control
+
+GitHub |  Code hosting and project management
+
+VS Code |  Code editor
 
 ---
 
 📁 Repository Structure
-
+```text
 codealpha_tasks/
 │
 ├── Calculator/
@@ -125,7 +153,7 @@ codealpha_tasks/
 │   └── style.css
 │
 └── README.md
-
+```
 ---
 
 ⚙️ How to Run Locally
@@ -134,7 +162,8 @@ Follow these steps to run any project on your local machine.
 
 1. Clone the repository
 
-git clone (https://github.com/Pragya158/codealpha_tasks)
+git clone
+ (https://github.com/Pragya158/codealpha_tasks)
 
 2. Open the repository
 
@@ -159,12 +188,19 @@ Open the "index.html" file in your browser or use the Live Server extension in V
 Through these projects, I gained practical experience in:
 
 - Writing structured HTML.
+
 - Designing attractive web interfaces using CSS.
+
 - Implementing interactive functionality using JavaScript.
+
 - DOM manipulation and event handling.
+
 - Creating responsive web layouts.
+
 - Organizing project files and assets.
+
 - Using Git and GitHub for version control.
+
 - Hosting projects using GitHub Pages.
 
 ---

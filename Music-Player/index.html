@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="icons/playlist.svg" alt="playlist" id="playlist-img">
+        <h2>FEEL THE MUSIC</h2>
+        <img src="icons/music.svg" alt="music" id="music-img">
+    </header>
+    <main>
+        <div class="left">
+            <div class="song-img">
+                <img src="images/musicanim.gif" alt="anim" id="musicanim">
+            </div>   
+            <div class="volume-div">
+                <div class="volume-img">
+                    <img src="icons/volume.svg" alt="volume" id="vol-svg">
+                </div>
+                <input type="range" id="volume-range" min="0" max="100" value="100" oninput="volume()">
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="details">
+                <h3 id="song-name">Velvet Snow</h3>
+                <h5 id="song-singer">Aether</h5>
+            </div>
+            
+            <div class="duration-div">
+                <span id="current-time">00:00</span>
+                <input type="range" id="song-duration" value="0" oninput="duration()">
+                <span id="total-duration">00:00</span>
+            </div>
+
+            <div class="controls">
+                <div class="prev-img" onclick="previousSong()">
+                    <img src="icons/prev.svg" alt="prev" id="prev-img">
+                </div>
+                <div class="play-pause" onclick="playPause()">
+                    <img src="icons/play.svg" alt="play" id="play-pause">
+                </div>
+                <div class="next-img" onclick="nextSong()">
+                    <img src="icons/next.svg" alt="next" id="next-img">
+                </div>
+            </div>
+        </div>
+
+        <div class="playlist">
+            <div class="playlist-song">
+                <img src="images/img1.jpg" alt="img">
+                <div class="song-details">
+                    <h2>Velvet Snow</h2>
+                    <h5>Aether</h5>
+                </div>
+            </div>
+            <div class="playlist-song"> 
+                <img src="images/img2.jpg" alt="img">
+                <div class="song-details">
+                    <h2>Noel</h2>
+                    <h5>Echo</h5>
+                </div>
+            </div>
+            <div class="playlist-song">
+                <img src="images/img3.jpg" alt="img">
+                <div class="song-details">
+                    <h2>Starlight</h2>
+                    <h5>Bell Chimes</h5>
+                </div>
+            </div>
+            <div class="playlist-song">
+                <img src="images/img4.jpg" alt="img">
+                <div class="song-details">
+                    <h2>Snowfall</h2>
+                    <h5>Chill Soul</h5>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

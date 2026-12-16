@@ -56,9 +56,9 @@ Features:
 
 Technologies Used: HTML5, CSS3, JavaScript
 
-🔗 Live Demo: "View Calculator" (ADD_CALCULATOR_LIVE_LINK)
+🔗 Live Demo: "View Calculator" (https://pragya158.github.io/codealpha_tasks/Calculator/)
 
-📂 Source Code: "View Calculator" (./Simple-Calculator)
+📂 Source Code: "View Calculator" (https://github.com/Pragya158/codealpha_tasks/tree/main/Calculator)
 
 ---
 

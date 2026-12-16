@@ -138,7 +138,7 @@ To run this project on your local machine:
 
 Step 1: Clone the repository.
 
-git clone (https://github.com/Pragya158/codealpha_tasks/tree/main)
+git clone (https://github.com/Pragya158/codealpha_tasks)
 
 Step 2: Open the "Music-Player" project folder.
 

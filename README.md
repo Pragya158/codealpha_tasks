@@ -28,9 +28,13 @@ An interactive and visually appealing image gallery designed to display images i
 Features:
 
 - Attractive and organized gallery layout.
+
 - Multiple image collections.
+
 - Interactive gallery interface.
+
 - Visually appealing image presentation.
+
 - Responsive design for different screen sizes.
 
 Technologies Used: HTML5, CSS3, JavaScript

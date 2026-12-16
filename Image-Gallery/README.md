@@ -76,19 +76,20 @@ JavaScript| Category filtering, lightbox, and interactive functionality
 ---
 
 📁 Project Structure
+
 ```text
-Image-Gallery/
+
+codealpha_tasks/
 │
-├── images/
-│
-├── README.md
-│
-├── index.html
-│
-├── script.js
-│
-├── style.css
-```
+└── Image-Gallery/
+    │
+    ├── images/
+    │
+    ├── README.md
+    ├── index.html
+    ├── script.js
+    └── style.css
+ ```
 
 Folder Description:
 

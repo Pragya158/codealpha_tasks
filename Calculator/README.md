@@ -40,19 +40,22 @@ Live Demo (https://pragya158.github.io/codealpha_tasks/Calculator/)
 
 ## Source Code
 Explore the complete source code of this this project:
-click here: (https://github.com/Pragya158/codealpha_tasks/tree/main/Calculator)
+click here  (https://github.com/Pragya158/codealpha_tasks/tree/main/Calculator)
 
 ---
 
 📂 Project Structure
+
 ```text
-Calculator/
+codealpha_tasks/
 │
-├── README.md
-├── index.html
-├── script.js
-├── style.css
-```
+└── Calculator/
+    │
+    ├── README.md
+    ├── index.html
+    ├── script.js
+    ├── style.css
+ ```
 ---
 
 🚀 Getting Started

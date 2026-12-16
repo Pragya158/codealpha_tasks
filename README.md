@@ -35,9 +35,9 @@ Features:
 
 Technologies Used: HTML5, CSS3, JavaScript
 
-🔗 Live Demo: "View Image Gallery" (ADD_IMAGE_GALLERY_LIVE_LINK)
+🔗 Live Demo: "View Image Gallery" (https://pragya158.github.io/codealpha_tasks/Image-Gallery/)
 
-📂 Source Code: "View Image Gallery" (./Image-Gallery)
+📂 Source Code: "View Image Gallery" (https://github.com/Pragya158/codealpha_tasks/tree/main/Image-Gallery)
 
 ---
 
@@ -80,9 +80,9 @@ Features:
 
 Technologies Used: HTML5, CSS3, JavaScript
 
-🔗 Live Demo: "View Music Player" (ADD_MUSIC_PLAYER_LIVE_LINK)
+🔗 Live Demo: "View Music Player" (https://pragya158.github.io/codealpha_tasks/Music-Player/)
 
-📂 Source Code: "View Music Player" (./Music-Player)
+📂 Source Code: "View Music Player" (https://github.com/Pragya158/codealpha_tasks/tree/main/Music-Player)
 
 ---
 
@@ -134,7 +134,7 @@ Follow these steps to run any project on your local machine.
 
 1. Clone the repository
 
-git clone ()
+git clone (https://github.com/Pragya158/codealpha_tasks)
 
 2. Open the repository
 

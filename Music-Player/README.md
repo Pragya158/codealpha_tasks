@@ -83,6 +83,7 @@ The project focuses on creating a responsive frontend application while implemen
 📱 Mobile Responsive View
 
 "Mobile View" 
+
 <img width="550" height="880" alt="mobailView" src="https://github.com/user-attachments/assets/43274a4b-339a-4c00-912f-d778eb0b5470" />
 
 

@@ -77,10 +77,15 @@ Follow these steps to run the project locally:
 📖 How to Use
 
 1. Enter numbers using the calculator buttons.
+
 2. Select the required mathematical operator.
+
 3. Enter the second number.
+
 4. Press "=" to get the result.
+
 5. Use "DEL" to remove the last entered character.
+
 6. Use "C" to clear the display.
 
 ---
@@ -92,10 +97,15 @@ I created this project to practice and improve my frontend development skills.
 Through this project, I gained practical experience in:
 
 - HTML structure and elements
+
 - CSS styling and responsive layouts
+
 - JavaScript functions and logic
+
 - DOM manipulation
+
 - Event handling
+
 - Handling mathematical operations
 
 ---

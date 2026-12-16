@@ -15,6 +15,7 @@ let totalDurationEl = document.querySelector("#total-duration");
 let index = 0;
 let playingSong = false;
 let track = document.createElement("audio");
+track.preload= "auto";
 let timer;
 
 let songs = [

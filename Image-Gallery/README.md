@@ -85,9 +85,9 @@ Image-Gallery/
 │
 ├── index.html
 │
-├── style.css
-│
 ├── script.js
+│
+├── style.css
 ```
 
 Folder Description:
